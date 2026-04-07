@@ -7,10 +7,7 @@ It allows users to explore and interact with the **IMDb dataset**, providing sea
 ---
 
 ## ✨ Features
-- 🔍 **Movie Search**: Query movies by title, genre, or year.  
-- ⭐ **Ratings & Reviews**: Display IMDb ratings and allow user reviews.  
-- 🎭 **Actor Profiles**: Browse actors and their filmography.  
-- 📊 **Data Visualization**: Charts for top movies, genres, and trends.  
+- 🔍 **Movie Search**: Query movies by title, or year.   
 - 🌐 **Frontend**: Built with React + Vite for fast development and optimized builds.  
 - 🛠️ **Backend**: RESTful API with Express.js and Node.js.  
 - 💾 **Database**: MySQL schema designed for IMDb dataset integration.  
